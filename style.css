@@ -1,0 +1,206 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+* {
+  font-family: "Inter", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --color-primary: #5C56E1;
+  --color-primary-dark: #5b21b6;
+  --color-accent: #8B5CF6;
+  --color-card: #FFFFFF;
+  --color-input: #F5F5FF;
+  --color-text: #09090E;
+  --color-placeholder: #5C5A87;
+  --color-border: #D4D4ED;
+  --color-gradient: linear-gradient(135deg, #5C56E1, #8B5CF6);
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  color: var(--color-text);
+  background: linear-gradient(#E9E9FF, #c7b1d3);
+}
+
+/* ==== Container ==== */
+.container {
+  position: relative;
+  width: 900px;
+  padding: 32px;
+  border-radius: 23px;
+  background: var(--color-card);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 6px;
+  border-radius: 23px 23px 0 0;
+  background: var(--color-gradient);
+}
+
+/* ==== Header ==== */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0;
+}
+
+.header .logo-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.header .logo-wrapper .logo {
+  height: 55px;
+  width: 56px;
+  display: flex;
+  color: #FFFFFF;
+  font-size: 1.35rem;
+  flex-shrink: 0;
+  border-radius: 15px;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-gradient);
+}
+
+.header .logo-wrapper h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.header .theme-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  background: var(--color-gradient);
+  border-radius: 50%;
+  color: #fff;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.header .theme-toggle:hover {
+  transform: scale(1.1);
+}
+
+/* ==== Prompt Container ==== */
+.prompt-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* Textarea */
+.prompt-textarea {
+  width: 100%;
+  min-height: 120px;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+  background: var(--color-input);
+  resize: none;
+  outline: none;
+  font-size: 0.95rem;
+  color: var(--color-text);
+}
+
+.prompt-textarea::placeholder {
+  color: var(--color-placeholder);
+}
+
+/* Dice button inside textarea */
+.prompt-btn {
+  position: absolute;
+  bottom: 80px;
+  right: 15px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-gradient);
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.prompt-btn:hover {
+  transform: scale(1.1);
+  opacity: 0.9;
+}
+
+/* ==== Actions Row ==== */
+.prompt-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+
+/* Dropdowns */
+.select-wrapper {
+  flex: 1; /* equal width for all dropdowns */
+}
+
+.select-wrapper select {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+  background: var(--color-input);
+  color: var(--color-text);
+  font-size: 0.95rem;
+  outline: none;
+  cursor: pointer;
+}
+
+.select-wrapper select:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(92, 86, 225, 0.25);
+}
+
+/* Generate Button */
+.generate-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 12px 20px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  background: var(--color-gradient);
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.generate-btn:hover {
+  transform: scale(1.03);
+  opacity: 0.9;
+}
